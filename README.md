@@ -2,20 +2,20 @@
 
 ### DevOps Engineer | AWS Cloud | Linux | Automation
 
-I'm an IT Support professional transitioning into DevOps and Cloud Engineering, passionate about cloud infrastructure, automation, Linux administration, and deploying scalable applications.
+I'm an aspiring DevOps and Cloud Engineer passionate about cloud infrastructure, automation, Linux administration, and deploying scalable applications.
 
-Currently developing my DevOps skills through hands-on projects and practical learning.
+I have 2 years of experience in freelance web development and am currently building my expertise in DevOps and Cloud Engineering through hands-on projects and practical learning.
 
 ---
 
 ## 🚀 About Me
 
-- 💻 1+ year of experience in IT Support
 - 🌐 2 years of experience as a Freelance Web Developer
-- ☁️ Learning AWS Cloud and DevOps engineering
+- ☁️ Developing skills in AWS Cloud and DevOps Engineering
 - 🐧 Interested in Linux administration and cloud infrastructure
 - ⚙️ Exploring CI/CD, containerization, and infrastructure automation
-- 📚 Continuously learning through hands-on projects
+- 🔧 Building hands-on projects using AWS and DevOps tools
+- 📚 Continuously learning and improving my technical skills
 
 ---
 
@@ -28,6 +28,8 @@ Currently developing my DevOps skills through hands-on projects and practical le
 ![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 ![Route53](https://img.shields.io/badge/Route_53-8C4FFF?style=for-the-badge&logo=amazonroute53&logoColor=white)
 ![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white)
+![ECR](https://img.shields.io/badge/Amazon_ECR-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![IAM](https://img.shields.io/badge/IAM-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 **DevOps & Automation**
 
@@ -56,35 +58,68 @@ Currently developing my DevOps skills through hands-on projects and practical le
 
 ## ☁️ Featured Projects
 
-### 1. Secure Website Hosting on AWS
-- Hosted a website using Amazon EC2 and Apache.
-- Configured an Application Load Balancer.
-- Integrated Route 53 for domain management.
-- Configured AWS Certificate Manager for SSL/TLS.
-- Enabled HTTPS traffic with HTTP-to-HTTPS redirection.
+### 1. Employee Management Portal – Automated CI/CD Deployment
 
-**Technologies:** AWS EC2, ALB, Route 53, ACM, Apache
+An end-to-end DevOps project demonstrating automated application building, Docker containerization, Amazon ECR image management, and Kubernetes deployment using Jenkins CI/CD pipelines.
 
-### 2. Dockerized Python Application
-- Containerized a Python application using Docker.
-- Worked with Docker images, containers, networks, and volumes.
-- Pushed container images to Amazon ECR.
+- Integrated GitHub with Jenkins using webhooks for automated pipeline triggering.
+- Created a declarative Jenkins pipeline with seven stages.
+- Containerized the application using Docker and Nginx Alpine.
+- Configured Amazon ECR for private Docker image storage.
+- Deployed the application on Kubernetes using Minikube.
+- Configured Kubernetes Deployment with two application replicas.
+- Automated image publishing and application deployment through Jenkins.
 
-**Technologies:** Python, Docker, AWS ECR
+**Technologies:** AWS EC2, IAM, ECR, Ubuntu, Jenkins, Docker, Kubernetes, Minikube, Git, GitHub, Nginx.
 
-### 3. Infrastructure Automation with Terraform
-- Practiced Infrastructure as Code.
+**Repository:** [Employee Management Portal – CI/CD](https://github.com/RahulRemanan2001/employee-management-portal-jenkins)
+
+**Documentation:** Complete implementation guide and configuration screenshots are available in the repository's `documentation/` folder.
+
+### 2. AWS Static Website Hosting
+
+Implemented static website hosting using AWS cloud services, focusing on secure content delivery and domain integration.
+
+- Configured Amazon S3 for static website hosting.
+- Integrated Amazon CloudFront for content delivery.
+- Configured Route 53 for domain management.
+- Used AWS Certificate Manager (ACM) for SSL/TLS certificate management.
+- Implemented secure website access through HTTPS.
+
+**Technologies:** AWS S3, CloudFront, Route 53, ACM.
+
+**Repository:** [AWS Static Website Hosting](https://github.com/RahulRemanan2001/aws-static-website-hosting)
+
+### 3. Dockerized Python Application
+
+Containerized a Python application using Docker and published container images to Amazon ECR.
+
+- Created Docker images for a Python application.
+- Worked with Docker containers, networks, and volumes.
+- Configured Amazon ECR for private image storage.
+- Practiced Docker image tagging and registry authentication.
+
+**Technologies:** Python, Docker, AWS ECR.
+
+### 4. Infrastructure Automation with Terraform
+
+Practiced Infrastructure as Code using Terraform to provision and manage AWS infrastructure.
+
 - Worked with AWS infrastructure provisioning.
-- Explored Terraform variables, outputs, and remote state.
+- Explored Terraform variables and outputs.
+- Practiced infrastructure configuration and remote state management.
 
-**Technologies:** Terraform, AWS
+**Technologies:** Terraform, AWS.
 
-### 4. Configuration Management with Ansible
+### 5. Configuration Management with Ansible
+
+Practiced automated server configuration and package management using Ansible.
+
 - Automated package installation and server configuration.
-- Managed multiple Linux servers using Ansible.
+- Managed Linux server configurations using Ansible.
 - Practiced inventories, playbooks, variables, and tags.
 
-**Technologies:** Ansible, Linux, Ubuntu
+**Technologies:** Ansible, Linux, Ubuntu.
 
 ---
 
@@ -112,6 +147,7 @@ Currently developing my DevOps skills through hands-on projects and practical le
 - Terraform Infrastructure Automation
 - Ansible Configuration Management
 - DevOps Best Practices
+- Cloud Infrastructure and Automation
 
 ---
 
